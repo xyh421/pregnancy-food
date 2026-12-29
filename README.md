@@ -1,12 +1,12 @@
-# 一周营养食谱 · 家庭餐桌
+# 营养食谱 · 家庭餐桌
 
-一个部署在 GitHub Pages 的静态家庭食谱网站，包含一周三餐安排与买菜清单。
+一个部署在 GitHub Pages 的静态家庭食谱网站，包含孕晚期四周食谱、哺乳期30天循环食谱、每周三次午餐汤、加餐、动态买菜清单及产后康复活动参考。
 
 ## 访问与技术
 
 - 站点：<https://food.laoxu.org/>
 - 技术：HTML、CSS、JavaScript；无需后端服务器或数据库。
-- 首页入口：`index.html`。
+- 首页入口：`index.html`；产后康复：`recovery.html`。两页均为公开通用健康信息，训练勾选仅存于本地浏览器。
 - 食谱维护与食品安全检查：[`docs/recipe-maintenance-guide.md`](docs/recipe-maintenance-guide.md)。
 
 ## 维护流程
